@@ -1,0 +1,9 @@
+# Fish Aquarium Restaurant - robots.txt
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://fish-aquarium-restaurant.vercel.app/sitemap.xml
+
+# Disallow admin/private paths (none currently)
+# Disallow: /config.js
